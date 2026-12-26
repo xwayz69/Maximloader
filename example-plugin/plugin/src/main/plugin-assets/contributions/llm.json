@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "provider_id": "com.example.runtime.demo",
+      "name": "DeepSeek Demo Provider",
+      "models": [
+        {
+          "id": "deepseek-v4-flash",
+          "name": "DeepSeek V4 Flash",
+          "context_tokens": 128000,
+          "vision": false
+        }
+      ]
+    }
+  ]
+}
